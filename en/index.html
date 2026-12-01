@@ -21,20 +21,20 @@ a{color:var(--accent)}
 <main>
 <p class="lang"><a href="../" hreflang="fi">Suomeksi</a></p>
 <h1>PC Vital – Privacy Policy</h1>
-<p>Updated 25 November 2026</p>
+<p>Updated 30 November 2026</p>
 <p>This policy covers the Windows app PC Vital.</p>
 <h2>In short</h2>
 <p>PC Vital does not send information about you to the publisher. The app has no user account, no ads, no usage analytics and no crash reporting of its own. Measurements and history are stored only on this PC. If you want to send feedback, you send it yourself from your own email.</p>
 <p>The app connects to the internet only in the situations listed below. Most of them start only when you press a button. Without a button press, the app connects only to the Microsoft Store to check the license, to check for program and driver updates and, after you have started monitoring, for the connection quality log.</p>
 <h2>When the app uses the internet</h2>
-<p>Requests to Cloudflare and Have I Been Pwned include the app&#39;s name and version (KoneenTila/1.2). They contain no information about you.</p>
+<p>Requests to Cloudflare and Have I Been Pwned include the app&#39;s name and version (KoneenTila/1.3). They contain no information about you.</p>
 <h3>Speed test</h3>
 <p>Recipient: Cloudflare, Inc., server speed.cloudflare.com.</p>
 <p>The test starts only when you press the speed test button on the Network page or the Overview page, and the app asks for permission before every test. The test downloads and uploads test data to a Cloudflare server. On a fast connection it transfers about 0.7 GB. Cloudflare sees your IP address, as does every server your PC connects to. The result is not sent to Cloudflare or anywhere else. It is stored only on this PC.</p>
 <p>Cloudflare privacy policy: <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a></p>
 <h3>Password leak check</h3>
 <p>Recipient: the Have I Been Pwned service, owned and operated by Superlative Enterprises Pty Ltd (Australia), server api.pwnedpasswords.com. The service uses Cloudflare, so Cloudflare also sees the request.</p>
-<p>When you type a password on the Security page and check it, the app calculates a hash (SHA-1) of the password. Only the first five characters of the hash are sent to the service. The service returns a list of hashes, and the comparison is done on this PC. The password and the full hash are never sent or stored. The service pads its answer with random lines, so the size of the answer does not reveal the result.</p>
+<p>When you type a password on the Security page or the Protect PC page and check it, the app calculates a hash (SHA-1) of the password. Only the first five characters of the hash are sent to the service. The service returns a list of hashes, and the comparison is done on this PC. The password and the full hash are never sent or stored. The service pads its answer with random lines, so the size of the answer does not reveal the result.</p>
 <p>Have I Been Pwned privacy policy: <a href="https://haveibeenpwned.com/Privacy">https://haveibeenpwned.com/Privacy</a></p>
 <h3>Connection quality log</h3>
 <p>Recipient: your network&#39;s default gateway, usually your own router (on a VPN it can be the VPN service&#39;s gateway), and Cloudflare, Inc., address 1.1.1.1.</p>
@@ -42,13 +42,14 @@ a{color:var(--accent)}
 <h3>Checking for program updates</h3>
 <p>Recipient: Microsoft Corporation, the Windows Package Manager (winget) catalog at cdn.winget.microsoft.com. The app uses only this one winget source.</p>
 <p>When you open the Optimize PC page, the app asks winget to fetch the latest program versions from the catalog. The catalog is compared with the programs installed on this PC, on this PC. During the trial and in the full version, the same check also runs in the background at most once a day, no earlier than five minutes after the app starts, and you are notified about new versions. The background check is on by default. You can turn it off in Settings with the Check for updates in the background switch. The switch affects only the background check: the Optimize PC page still fetches the catalog when it opens, even when the switch is off. The background check also does not run when notifications are turned off. On a metered connection the catalog is not fetched without your permission, and the background check does not run.</p>
+<p>The Protect PC page fetches the same catalog only when you press a browser update search button there, such as Check browser updates, and again after you have updated a browser from that page, so that the result can be verified. The page shows only the browsers from the list.</p>
 <p>winget is a Microsoft program and may send its own diagnostic data to Microsoft according to your Windows diagnostic data settings and winget&#39;s own setting. The Microsoft Privacy Statement applies to it.</p>
 <h3>Updating a program</h3>
 <p>Recipient: the publisher of the program being updated. The download address is in the program&#39;s entry in the winget catalog. For example, a Git update is downloaded from GitHub.</p>
-<p>A program is updated only when you choose it and confirm the update. winget then downloads the new version from the publisher&#39;s server and installs it.</p>
+<p>A program is updated only when you start the update yourself and confirm it. On the Optimize PC page you choose which programs to update. The Update browser button on the Protect PC page (Update browsers for several) updates all the browsers listed on the page, and the confirmation names them before the update. winget downloads the new version from the publisher&#39;s server and installs it.</p>
 <h3>Driver update check</h3>
 <p>Recipient: Microsoft Corporation, Windows Update. If your PC is managed by an organization, the search may go to the organization&#39;s own update server.</p>
-<p>When you check drivers on the Drivers page or run a health check, the app asks Windows Update to look for available drivers. Windows Update runs the search just like a search started from Windows Settings. The app does not install drivers.</p>
+<p>When you check drivers on the Drivers page or run a health check (also with the Check protection button on the Protect PC page), the app asks Windows Update to look for available drivers. Windows Update runs the search just like a search started from Windows Settings. The app does not install drivers.</p>
 <p>During the trial and in the full version, the app also asks Windows Update to look for drivers in the background at most once a day, no earlier than five minutes after the app starts, so that the health check can use a ready result. The search runs only when the Check for updates in the background switch in Settings is on, and not when the connection is set as metered or its cost is unknown. The notification setting does not affect this search. The result stays in the app&#39;s memory, and only a summary is stored in the health check results.</p>
 <h3>Virus scan</h3>
 <p>Recipient: the app sends nothing. The scan is done by Microsoft Defender, whose cloud services work according to your Windows Security settings.</p>
@@ -59,11 +60,23 @@ a{color:var(--accent)}
 <p>Microsoft Privacy Statement: <a href="https://privacy.microsoft.com/">https://privacy.microsoft.com/</a></p>
 <h3>Links</h3>
 <p>Recipient: whoever runs the page that opens, for example Microsoft, Google or Mozilla.</p>
-<p>Some buttons open Windows settings or help pages on the web. Web pages open in your browser, and the website&#39;s own privacy policy applies.</p>
+<p>Some buttons open Windows settings or help pages on the web. The Protect PC page also opens the security settings of your Microsoft and Google accounts, and its extensions page link starts Edge or Chrome on the browser&#39;s own extensions page. Web pages open in your browser, and the website&#39;s own privacy policy applies.</p>
 <h3>Feedback</h3>
 <p>Recipient: the publisher by email (teemu.hanninen78@gmail.com), only if you send the message yourself.</p>
 <p>The Give feedback view puts together the message you write and opens it in your own email program. The app sends nothing: the message leaves only when you press Send in your email program. The message contains what you wrote, and the subject line contains the app version. If you open feedback from the result of a guided task, the name of the task, for example Optimize PC, is also included in the subject and message. Basic PC information (Windows version, app version and device model) is included only if you choose it, and you can see it before sending. The computer name, user name and file paths are never included.</p>
 <p>The publisher receives your email address and your message. The message passes through your email service and the publisher&#39;s email service (Google Gmail). They are used only to reply to your feedback and to improve the app, and they are not shared with anyone. We delete the message once the matter is handled, at the latest after 12 months. The legal basis is legitimate interest: you contact us yourself, and the message is used only to handle your matter and to improve the app. You can ask for your messages to be deleted at the same address.</p>
+<h2>What Protect PC reads on this PC</h2>
+<p>Protect PC reads the information below when you start a check, when you open the page while a check is still unfinished and when you try reading again. It can also read it again when you return to the app after opening Windows settings or another link from the page. It does not read it in the background.</p>
+<ul>
+<li>Windows security settings: the state of Microsoft Defender real-time protection and the Controlled folder access setting, and the name of any other antivirus in use.</li>
+<li>The names of installed programs from the Windows registry, including those the list of installed apps does not show, the names of running programs, and whether Quick Assist is installed or running. They are used to recognize known remote access apps.</li>
+<li>Edge and Chrome extensions: the extension folders of the browser profiles, and each extension&#39;s information file (manifest.json) and name language file. Protect PC does not open other browser files: no saved passwords, cookies, browsing history or browser settings. Firefox extensions are not read.</li>
+<li>The names and security types of saved Wi-Fi networks, and whether the PC has a wireless network adapter. The app does not ask for network passwords in plain text and does not use them.</li>
+<li>Connection events from the Windows Wi-Fi log from the last 30 days, if the app is allowed to read the log. Only the time and security type of a connection are used.</li>
+</ul>
+<p>The app does not send the information listed above to the publisher or anyone else. The page shows the names of recognized remote access apps, browser extensions, open Wi-Fi networks, browsers to be updated and any other antivirus. The names of programs, extensions and networks are not stored in the state file of Protect PC.</p>
+<p>The page also shows the results of the health check and the virus scan, and the result of the browser update search. Check protection runs the whole health check, and its results are stored just as when you run it from the Health check page.</p>
+<p>When the trial has ended and you have not bought the full version, the Protect PC page shows only a locked view, and the feature does not read this information.</p>
 <h2>What the app stores on this PC</h2>
 <p>The files are in the folder %LocalAppData%\KoneenTila. In the version installed from the Microsoft Store, Windows keeps them in the app&#39;s own folder and deletes them when you uninstall the app.</p>
 <p>The history folder contains:</p>
@@ -73,9 +86,10 @@ a{color:var(--accent)}
 <li>battery capacity and charge cycle count once a day, and the sizes and paths of large folders</li>
 <li>Optimize PC measurements from the last 30 sign-ins: the sign-in time and the names of programs started after sign-in with the processor time they used</li>
 <li>results of the health check, speed test, performance tests, Cooler PC page and Prepare PC for sale</li>
+<li>the state of the Protect PC check: step results, your own marks (for example reviewed or skipped), their times, and counts such as the number of open Wi-Fi networks and browser extensions. The names of programs, extensions and networks are not stored in it.</li>
 <li>the connection quality log, if you have started monitoring.</li>
 </ul>
-<p>Daily files and folder sizes are deleted after 30 days. Battery history, all performance test results, Optimize PC measurements and the latest results of other features are kept until you clear the history.</p>
+<p>Daily files and folder sizes are deleted after 30 days. Battery history, all performance test results, Optimize PC measurements, the current marks and the results of the two latest checks of Protect PC, and the latest results of other features are kept until you clear the history.</p>
 <p>If the trial ends and you do not buy the full version, the app no longer collects history and does not stay in the background when you close the window. Daily files already collected are deleted after 30 days, the next time the app is running. Other data is kept until you clear the history or uninstall the app.</p>
 <p>Outside the history folder:</p>
 <ul>
